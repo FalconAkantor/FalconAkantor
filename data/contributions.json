@@ -1,43 +1,8 @@
 {
  "user": "FalconAkantor",
- "fetched_at": "2026-12-12T20:46:56Z",
+ "fetched_at": "2026-12-13T19:58:05Z",
  "total": 11,
  "days": [
-  {
-   "date": "2025-12-07",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-08",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-09",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-10",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-11",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-12",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-13",
-   "level": 0,
-   "count": 0
-  },
   {
    "date": "2025-12-14",
    "level": 0,
@@ -1855,6 +1820,11 @@
   },
   {
    "date": "2026-12-12",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-13",
    "level": 0,
    "count": 0
   }
