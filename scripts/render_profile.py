@@ -60,7 +60,6 @@ INFO = [
     ("Seguridad", "Nmap · Scapy · monitorización de red"),
     ("Bots", "Telegram · WhatsApp · Discord"),
     ("Actividad", None),  # se calcula
-    ("Web", "falconakantor.github.io/Portfolio"),
 ]
 
 

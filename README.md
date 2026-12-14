@@ -21,8 +21,6 @@
 | **[NmapTelegramScan](https://github.com/FalconAkantor/NmapTelegramScan)** | Escanea la red local con nmap y avisa por Telegram de qué dispositivos entran y salen. |
 
 <p align="center">
-  <a href="https://falconakantor.github.io/Portfolio/es/"><b>🌐 Portfolio</b></a>
-  &nbsp;·&nbsp;
   <a href="mailto:nacho.automariza@gmail.com"><b>✉️ nacho.automariza@gmail.com</b></a>
 </p>
 
