@@ -1,7 +1,7 @@
 {
  "user": "FalconAkantor",
- "fetched_at": "2027-01-01T13:42:31Z",
- "total": 84,
+ "fetched_at": "2027-01-02T12:18:04Z",
+ "total": 87,
  "days": [
   {
    "date": "2025-12-28",
@@ -1850,8 +1850,13 @@
   },
   {
    "date": "2027-01-01",
-   "level": 3,
-   "count": 6
+   "level": 4,
+   "count": 9
+  },
+  {
+   "date": "2027-01-02",
+   "level": 0,
+   "count": 0
   }
  ]
 }
